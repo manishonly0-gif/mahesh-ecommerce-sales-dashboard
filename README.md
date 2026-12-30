@@ -1,6 +1,9 @@
 # Mahesh E-commerce Sales Dashboard (Power BI)
 An interactive, single-page Power BI dashboard for exploring e-commerce sales, profit, products, customers and payment methods.
-![Dashboard preview](images/dashboard.png)
+
+## Dashboard Preview
+
+![Mahesh E-commerce Sales Dashboard](./mahesh-dashboard.png.png)
 
 ## Questions it answers
 - What are the total sales amount, quantity, profit and order value?
@@ -25,6 +28,26 @@ The report uses two tables:
 - **Details:** amount, profit, quantity, category, sub-category, payment mode, AOV
 ## Tools
 Power BI Desktop (data modelling, Top N filters, slicers, custom background)
+
+## 🛠 Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modeling
+- Data Visualization
+
+## 📈 Key Performance Indicators
+
+- Total Sales
+- Total Profit
+- Total Quantity
+- Average Order Value
+
+## 📁 Dataset
+
+- Details.csv
+- Orders.csv
 ## How to open
 1. Download or clone this repository.
 2. Open `mahesh_ecommerce_sales_dashboard.pbix` in a recent version of Power BI Desktop.
